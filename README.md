@@ -14,9 +14,13 @@ Windows 11 里，蓝牙耳机从「已配对」到「已连接」通常要点 3~
 - 原生 Win32 + C++，单文件 `BluetoothTray.exe`（约 180 KB），**无任何运行时依赖**
 - 开机自启只写 `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`，不装服务、不写系统目录
 
+## 下载
+
+- [最新版本 Release](https://github.com/TATZhaohn/BluetoothTray/releases/latest) — 直接下载编译好的 `BluetoothTray.exe`
+
 ## 使用
 
-1. 构建（见下节），或直接运行编译好的 `BluetoothTray.exe`
+1. 下载（或自行编译）`BluetoothTray.exe`，双击运行
 2. 托盘出现蓝紫色圆形图标（小图标可能被 Windows 折叠，点任务栏 `^` 展开）
 3. 中键单击图标 → 自动连接；右键图标 → 菜单
 4. 想让它开机自动运行，右键菜单勾选「开机自动启动」
