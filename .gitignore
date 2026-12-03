@@ -1,0 +1,12 @@
+# 构建产物
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.log
+
+# 编辑器 / 工具
+.vs/
+*.user
+.idea/

@@ -1,0 +1,28 @@
+name: Build
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup MSVC
+        uses: ilammy/msvc-dev-cmd@v1
+
+      - name: Build
+        working-directory: src
+        shell: cmd
+        run: |
+          rc /nologo /fo app.res app.rc
+          cl /nologo /O2 /MT /utf-8 /EHsc /W3 /DUNICODE /D_UNICODE BluetoothTray.cpp app.res /link /SUBSYSTEM:WINDOWS /OUT:..\BluetoothTray.exe user32.lib shell32.lib advapi32.lib
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BluetoothTray
+          path: BluetoothTray.exe
