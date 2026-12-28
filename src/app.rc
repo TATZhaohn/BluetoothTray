@@ -1,1 +1,4 @@
 101 ICON "app.ico"
+102 ICON "busy.ico"
+103 ICON "success.ico"
+104 ICON "failure.ico"

@@ -34,9 +34,9 @@ echo [BluetoothTray] Compiling...
 pushd "%~dp0src"
 rc /nologo /fo app.res app.rc
 if errorlevel 1 goto :fail
-cl /nologo /O2 /MT /utf-8 /EHsc /W3 /DUNICODE /D_UNICODE BluetoothTray.cpp app.res /link /SUBSYSTEM:WINDOWS /OUT:..\BluetoothTray.exe user32.lib shell32.lib advapi32.lib
+cl /nologo /O2 /MT /std:c++17 /utf-8 /EHsc /W3 /DUNICODE /D_UNICODE BluetoothTrayDirect.cpp app.res /link /SUBSYSTEM:WINDOWS /OUT:..\BluetoothTray.exe user32.lib shell32.lib advapi32.lib
 if errorlevel 1 goto :fail
-del /q app.obj app.res 2>nul
+del /q BluetoothTrayDirect.obj app.res 2>nul
 popd
 
 echo.

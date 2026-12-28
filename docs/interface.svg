@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#151b24"/>
+      <stop offset="1" stop-color="#0b0f14"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <style>
+      .t { font-family: 'Microsoft YaHei', 'Segoe UI', 'PingFang SC', sans-serif; fill: #e6edf3; }
+      .muted { fill: #9aa7b4; }
+      .dim { fill: #6e7b8a; }
+      .menu-text { font-size: 20px; fill: #f0f3f6; }
+      .menu-sep { stroke: #3a4350; stroke-width: 1; }
+      .panel { fill: #161b22; stroke: #30363d; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <rect width="1400" height="860" fill="url(#bg)"/>
+  <text class="t" x="64" y="74" font-size="34" font-weight="700">BluetoothTray v1.2.0</text>
+  <text class="t muted" x="64" y="108" font-size="18">Windows 蓝牙音频托盘工具 · 新版界面示意图</text>
+  <rect x="64" y="134" width="430" height="648" rx="18" class="panel" filter="url(#shadow)"/>
+  <text class="t" x="94" y="184" font-size="23" font-weight="700">托盘图标状态</text>
+  <text class="t muted" x="94" y="214" font-size="15">关闭通知气泡时，仍有图标颜色反馈</text>
+
+  <rect x="94" y="248" width="56" height="56" rx="14" fill="#3c3c3c" stroke="#5a5a5a" stroke-width="2"/>
+  <text class="t" x="172" y="272" font-size="19" font-weight="700">待机</text>
+  <text class="t muted" x="172" y="298" font-size="15">深灰 #3C3C3C</text>
+
+  <rect x="94" y="338" width="56" height="56" rx="14" fill="#a0a0a0" stroke="#c4c4c4" stroke-width="2"/>
+  <text class="t" x="172" y="362" font-size="19" font-weight="700">连接中</text>
+  <text class="t muted" x="172" y="388" font-size="15">浅灰 #A0A0A0</text>
+
+  <rect x="94" y="428" width="56" height="56" rx="14" fill="#34c759" stroke="#7ee39a" stroke-width="2"/>
+  <text class="t" x="172" y="452" font-size="19" font-weight="700">确认成功</text>
+  <text class="t muted" x="172" y="478" font-size="15">保持浅灰 500 ms 后闪绿色 4 次</text>
+  <text class="t dim" x="172" y="500" font-size="13">绿/间隔各 250 ms，随后恢复深灰</text>
+
+  <rect x="94" y="540" width="56" height="56" rx="14" fill="#ff453a" stroke="#ff8b84" stroke-width="2"/>
+  <text class="t" x="172" y="564" font-size="19" font-weight="700">未确认成功</text>
+  <text class="t muted" x="172" y="590" font-size="15">立即闪红色 4 次</text>
+  <text class="t dim" x="172" y="612" font-size="13">红/间隔各 250 ms，随后恢复深灰</text>
+
+  <text class="t dim" x="94" y="686" font-size="14">指示灯含义：检测到蓝牙连接建立或播放端点</text>
+  <text class="t dim" x="94" y="708" font-size="14">已就绪；不保证已切为默认输出或已经出声。</text>
+
+  <rect x="540" y="150" width="600" height="520" rx="16" fill="#0f141b" stroke="#30363d" stroke-width="1.5"/>
+  <text class="t muted" x="568" y="184" font-size="15">右键托盘图标（一级菜单）</text>
+  <rect x="568" y="204" width="372" height="452" rx="12" fill="#1c1f26" stroke="#3a4350" stroke-width="1.5" filter="url(#shadow)"/>
+  <text class="t menu-text" x="596" y="256">连接全部蓝牙音频设备</text>
+  <line x1="592" y1="278" x2="916" y2="278" class="menu-sep"/>
+  <text class="t menu-text" x="596" y="322">中键连接方式</text>
+  <text class="t muted" x="896" y="322" font-size="20">›</text>
+  <text class="t menu-text" x="596" y="368">绑定固定设备（已选 1/1）</text>
+  <text class="t muted" x="896" y="368" font-size="20">›</text>
+  <line x1="592" y1="400" x2="916" y2="400" class="menu-sep"/>
+  <text class="t menu-text" x="596" y="444">✓  开机自动启动</text>
+  <text class="t menu-text" x="596" y="490">✓  显示通知气泡</text>
+  <line x1="592" y1="522" x2="916" y2="522" class="menu-sep"/>
+  <text class="t menu-text" x="596" y="566">退出</text>
+
+  <rect x="952" y="204" width="330" height="170" rx="12" fill="#1c1f26" stroke="#3a4350" stroke-width="1.5" filter="url(#shadow)"/>
+  <text class="t menu-text" x="976" y="248">●  全部蓝牙音频设备</text>
+  <text class="t menu-text" x="976" y="296">○  固定设备</text>
+  <text class="t dim" x="976" y="338" font-size="13">子菜单「中键连接方式」（单选）</text>
+
+  <rect x="952" y="410" width="330" height="176" rx="12" fill="#1c1f26" stroke="#3a4350" stroke-width="1.5" filter="url(#shadow)"/>
+  <text class="t menu-text" x="976" y="452">示例设备 A  [A1B2C3D4E5F6]</text>
+  <text class="t menu-text" x="976" y="498">示例设备 B  [001122334455]</text>
+  <line x1="976" y1="520" x2="1256" y2="520" class="menu-sep"/>
+  <text class="t menu-text" x="976" y="556">取消绑定</text>
+  <text class="t dim" x="976" y="600" font-size="13">子菜单「绑定固定设备」（单选，最多 1 台）</text>
+
+  <text class="t dim" x="64" y="824" font-size="14">示意图：根据 v1.2.0 源码中的菜单文案与结构绘制，并非实机截图；设备名与地址均为示例。</text>
+</svg>
